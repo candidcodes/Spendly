@@ -1,0 +1,32 @@
+# Env
+.env
+*.env
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Backend
+api/node_modules/
+api/.env
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Misc
+coverage/
+.cache/
